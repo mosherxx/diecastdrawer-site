@@ -1,5 +1,66 @@
 [
   {
+    "modelName": "Land Rover Defender 90 1986 Camel Trophy Australia Team France",
+    "productCode": "MGT01447",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129200220440.JPG",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
+    ]
+  },
+  {
+    "modelName": "Chevrolet Corvette Z06 GT3.R #81 DragonSpeed 2026 IMSA Daytona 24 Hrs",
+    "productCode": "MGT01446",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129195902266.JPG",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection",
+      "IMSA"
+    ]
+  },
+  {
+    "modelName": "Lamborghini Urus Performante Verde Selvans",
+    "productCode": "MGT01445",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129195435937.JPG",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
+    ]
+  },
+  {
+    "modelName": "Cadillac Eldorado Biarritz 1959 Persian Sand",
+    "productCode": "MGT01444",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129195005306.JPG",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
+    ]
+  },
+  {
+    "modelName": "Mercedes-Benz 560 SEC Blue-Black Metallic",
+    "productCode": "MGT01443",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129194542059.JPG",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
+    ]
+  },
+  {
+    "modelName": "LB-Silhouette WORKS GT NISSAN 35GT-RR Ver.1 ADVAN",
+    "productCode": "MGT01423",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129194030241.JPG",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
+    ]
+  },
+  {
     "modelName": "Nissan GT-R NISMO GT3 #24 Woodstock Peanuts x MINI GT Collection",
     "productCode": "MGT01359",
     "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261117180531833.JPG",
@@ -1223,7 +1284,7 @@
   {
     "modelName": "Land Rover Defender 110 Crew Cab “Skyfall”",
     "productCode": "MGT00918",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/05/20260506055019915.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261130001619567.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -1234,7 +1295,7 @@
   {
     "modelName": "Aston Martin DBS “Casino Royale”",
     "productCode": "MGT00917",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/05/20260506054637200.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261130001326020.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -1317,7 +1378,7 @@
   {
     "modelName": "Aston Martin DB5 “Skyfall”",
     "productCode": "MGT00913",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/04/20260420171804882.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129234134273.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -1328,7 +1389,7 @@
   {
     "modelName": "Jaguar XKR \"Die Another Day\"",
     "productCode": "MGT00908",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/04/20260420171427028.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129232004263.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -1339,7 +1400,7 @@
   {
     "modelName": "Aston Martin DB10 “Spectre”",
     "productCode": "MGT00910",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/04/20260420165945418.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129232850453.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -1361,7 +1422,7 @@
   {
     "modelName": "Toyota 2000GT Roadster “You Only Live Twice”",
     "productCode": "MGT00915",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/04/20260420164559818.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129235252490.jpg",
     "isReleased": false,
     "marque": "Full Collection",
     "marques": [
@@ -1372,7 +1433,7 @@
   {
     "modelName": "BMW Z3 “GoldenEye”",
     "productCode": "MGT00914",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/04/20260420164118621.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129234936509.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -1383,7 +1444,7 @@
   {
     "modelName": "Aston Martin V8 Vantage “The Living Daylights” – Weapons Off",
     "productCode": "MGT00916",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/04/20260420163353380.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129235538652.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -1394,7 +1455,7 @@
   {
     "modelName": "Aston Martin DB5 “Casino Royale”",
     "productCode": "MGT00909",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/04/20260420162901657.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129232503313.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -1683,7 +1744,7 @@
   {
     "modelName": "Lotus Esprit Turbo Copper Fire Metallic \"For Your Eyes Only\"",
     "productCode": "MGT00912",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/02/20260211175059681.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129233443103.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -2312,7 +2373,7 @@
   {
     "modelName": "McLaren MCL38 #81 Oscar Piastri 2024 F1 2024 Hungarian GP Winner",
     "productCode": "MGT01146",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2025/11/20251102051615984.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261130004705122.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -2322,7 +2383,7 @@
   {
     "modelName": "McLaren MCL38 #4 Lando Norris 2024 F1 2024 Hungarian GP 2nd Place",
     "productCode": "MGT01145",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2025/11/20251102041450375.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261130002216091.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -2555,7 +2616,7 @@
   {
     "modelName": "Mercedes-Benz 190E 2.5-16 Evolution II #37 1995 SE Asia Touring Car Championship",
     "productCode": "MGT01125",
-    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2025/08/20250826060619677.JPG",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261130001944712.jpg",
     "isReleased": true,
     "marque": "Full Collection",
     "marques": [
@@ -11754,6 +11815,17 @@
       "Full Collection",
       "Limited Edition",
       "Regional Exclusive"
+    ]
+  },
+  {
+    "modelName": "H. Tamura Collection (Shūshō) – The Final Chapter",
+    "productCode": "MGTS0025",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129225647038.JPG",
+    "isReleased": false,
+    "marque": "MINI GT Set",
+    "marques": [
+      "Full Collection",
+      "MINI GT Set"
     ]
   },
   {
