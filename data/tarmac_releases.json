@@ -304,14 +304,6 @@
     "make": "Toyota"
   },
   {
-    "modelName": "HKS Toyota GR86 Grey with Oil Can",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-038-GY_d.jpg?v=1789918554",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-hks-toyota-gr86-grey-with-oil-can-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Toyota"
-  },
-  {
     "modelName": "Pagani Utopia Green Metallic",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL055-GR_M03.jpg?v=1789919332",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-pagani-utopia-green-metallic-tarmac-works-global64",
@@ -336,22 +328,6 @@
     "make": ""
   },
   {
-    "modelName": "RWB 993 Karajishi Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL017-KJ_M01.jpg?v=1789920067",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-rwb-993-karajishi-special-edition-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "RWB"
-  },
-  {
-    "modelName": "Porsche 911 GT3 R Suzuka 1000km - Intercontinental GT Challenge 2025 - Phantom Global Racing #13 with Tarmac Cards",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-084-25SUZ13_M01.jpg?v=1789920275",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-911-gt3-r-suzuka-1000km-intercontinental-gt-challenge-2025-phantom-global-racing-13-with-tarmac-cards-tarmac-works-x-ixo-models-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Porsche"
-  },
-  {
     "modelName": "Mercedes-Benz SLS AMG GT3 12h ZANDVOORT 2014 #33 Winner",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-087-14ZDV33_M01.jpg?v=1789920268",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-benz-sls-amg-gt3-12h-zandvoort-2014-33-winner-tarmac-works-hobby64",
@@ -366,14 +342,6 @@
     "scale": "1/64",
     "series": "HOBBY64",
     "make": "Lancia"
-  },
-  {
-    "modelName": "Ferrari F40 LM Chrome Blue",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-075-BC_M03.jpg?v=1789921047",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-lm-chrome-blue-tarmac-works-x-ixo-models-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Ferrari"
   },
   {
     "modelName": "Minichamps 1/64 McLaren Formula 1 Team MCL39 - Lando Norris #4 - Winner Monaco GP 2025",
@@ -456,36 +424,12 @@
     "make": "Honda"
   },
   {
-    "modelName": "Mitsubishi Fuso Super Great LB-TRUCKS",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64T-TL001-LBY_M02.jpg?v=1787910241",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mitsubishi-fuso-super-great-lb-trucks-tarmac-works-truck64",
-    "scale": "1/64",
-    "series": "TRUCK64",
-    "make": "Mitsubishi"
-  },
-  {
-    "modelName": "Porsche 928 S Red",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-083-RE_M02.jpg?v=1786047993",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-928-s-red-tarmac-works-x-ixo-models-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Porsche"
-  },
-  {
     "modelName": "Toyota GR Corolla Grey with oil can packaging",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-066-GY_M01.jpg?v=1786048078",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-toyota-gr-corolla-grey-with-oil-can-packaging-tarmac-works-global64",
     "scale": "1/64",
     "series": "GLOBAL64",
     "make": "Toyota"
-  },
-  {
-    "modelName": "McLaren MCL60 Japanese Grand Prix 2023 #81 Oscar Piastri",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-F070-OP3_M03.jpg?v=1786048153",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mclaren-mcl60-japanese-grand-prix-2023-81-oscar-piastri-tarmac-works-x-ixo-models-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "McLaren"
   },
   {
     "modelName": "Mitsubishi Lancer Evolution II Hong Kong Beijing Rally 1994 #3",
@@ -496,22 +440,6 @@
     "make": "Mitsubishi"
   },
   {
-    "modelName": "LB-WORKS 720S White",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-106-WH_M01.jpg?v=1786048242",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-lb-works-720s-white-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": ""
-  },
-  {
-    "modelName": "LB-WORKS 720S Black",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-106-BK_M03.jpg?v=1786048300",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-lb-works-720s-black-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": ""
-  },
-  {
     "modelName": "Lancia Delta HF Integrale Mogürt-Salgó Rallye 1993 Winner #1",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-049-93MSR01_M03.jpg?v=1786048366",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-lancia-delta-hf-integrale-mogurt-salgo-rallye-1993-winner-1-tarmac-works-hobby64",
@@ -520,36 +448,12 @@
     "make": "Lancia"
   },
   {
-    "modelName": "Ferrari F40 GTE Red",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-088-RE_M03.jpg?v=1786048389",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-gte-red-tarmac-works-x-ixo-models-road64",
-    "scale": "1/64",
-    "series": "ROAD64",
-    "make": "Ferrari"
-  },
-  {
-    "modelName": "Volkswagen T3 Van GRS - Schuco x Tarmac Works COLLAB64",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64S-001-GRS_M01.jpg?v=1786048439",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-volkswagen-t3-van-grs-schuco-x-tarmac-works-collab64",
-    "scale": "1/64",
-    "series": "COLLAB64",
-    "make": "Volkswagen"
-  },
-  {
     "modelName": "Porsche 911 Carrera RS (964) Ruby Star - Schuco x Tarmac Works COLLAB64",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64S-017-RS_M01.jpg?v=1786048337",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-911-carrera-rs-964-ruby-star-collab64-schuco-x-tarmac-works",
     "scale": "1/64",
     "series": "COLLAB64",
     "make": "Porsche"
-  },
-  {
-    "modelName": "Mercedes-Benz AMG GT Black Series Grey",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-042-GY_M01.jpg?v=1784516349",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-benz-amg-gt-black-series-grey-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mercedes-Benz"
   },
   {
     "modelName": "Mercedes-AMG F1 W14 E Performance Italian Grand Prix 2023 #44 Lewis Hamilton",
@@ -576,30 +480,6 @@
     "make": "Toyota"
   },
   {
-    "modelName": "Pandem Toyota GR Yaris Toy Story - 30th Anniversary with Tarmac Cards",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-080-TS2_M03_1.jpg?v=1784516842",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-pandem-toyota-gr-yaris-toy-story-30th-anniversary-with-tarmac-cards-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "PANDEM"
-  },
-  {
-    "modelName": "RWB 930 Southern Cross",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL015-SC_M01.jpg?v=1784538151",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-rwb-930-southern-cross-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "RWB"
-  },
-  {
-    "modelName": "GRAMS28 Mars Rover 944 - Schuco x Tarmac Works COLLAB64",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64S-018-G28_a.jpg?v=1784539751",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-grams28-mars-rover-collab64-schuco-x-tarmac-works",
-    "scale": "1/64",
-    "series": "COLLAB64",
-    "make": ""
-  },
-  {
     "modelName": "Mitsubishi Discount Bundle - 1/64 Mitsubishi Lancer GSR Evolution Silver with Tarmac Cards & Event Special Mitsubishi Vol.01 (Pack)",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/Untitled_design_-_3.png?v=1782812511",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/mitsubishi-discount-bundle-1-64-mitsubishi-lancer-gsr-evolution-silver-with-tarmac-cards-event-special-mitsubishi-vol-01-pack",
@@ -624,52 +504,12 @@
     "make": "Vertex"
   },
   {
-    "modelName": "Ford Mustang GTD Red",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-086-RE_M02.jpg?v=1782462227",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ford-mustang-gtd-red-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Ford"
-  },
-  {
-    "modelName": "VERTEX Silvia (S 15) Mickey Mouse",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-023-MK_M01.jpg?v=1782461225",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-silvia-s-15-mickey-mouse-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Vertex"
-  },
-  {
-    "modelName": "VERTEX Silvia (S 14) Minnie Mouse",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-018-MN_M01.jpg?v=1782460928",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-silvia-s-14-minnie-mouse-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Vertex"
-  },
-  {
-    "modelName": "VERTEX Toyota Aristo JZS161 Red with Tarmac Cards",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-081-RE_M02_-_Copy.jpg?v=1783481288",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-toyota-aristo-jzs161-red-with-tarmac-cards-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Toyota"
-  },
-  {
     "modelName": "McLaren MCL60 Japanese Grand Prix 2023 #4 Lando Norris",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-F070-LN3_M03.jpg?v=1782459902",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mclaren-mcl60-japanese-grand-prix-2023-4-lando-norris-tarmac-works-x-ixo-models-global64",
     "scale": "1/64",
     "series": "GLOBAL64",
     "make": "McLaren"
-  },
-  {
-    "modelName": "Porsche 911 GT3 R GT World Challenge Asia 2025 Phantom Global Racing #13 with Tarmac Cards",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-084-25FUJ13_M03.jpg?v=1782458436",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-911-gt3-r-gt-world-challenge-asia-2025-phantom-global-racing-13-with-tarmac-cards-tarmac-works-x-ixo-models-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Porsche"
   },
   {
     "modelName": "Hyundai i20 N Rally1 Hybrid Croatia Rally 2024 #11",
@@ -688,68 +528,12 @@
     "make": "Mitsubishi"
   },
   {
-    "modelName": "Ferrari F40 LM Red",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-075-RE2_M01.jpg?v=1782453925",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-lm-red-tarmac-works-x-ixo-models-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Ferrari"
-  },
-  {
-    "modelName": "Koenigsegg One:1 Silver",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL054-SL_M02_f49c485b-0b7a-4077-a2db-a0ee1df682e6.jpg?v=1780660148",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-koenigsegg-one-1-silver-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Koenigsegg"
-  },
-  {
-    "modelName": "Vertex Ridge TE3005 Soarer with Tarmac Cards - GLOBAL64",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-080-TE3005_M02.jpg?v=1780660275",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-ridge-te3005-soarer-with-tarmac-cards-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Vertex"
-  },
-  {
-    "modelName": "Mazda RX-7 VeilSide Fortune7 Blue",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-075-BL_M01.jpg?v=1780660340",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mazda-rx-7-veilside-fortune7-blue-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mazda"
-  },
-  {
-    "modelName": "Mercedes-AMG GT3 Nürburgring Rennen 24h 2026",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-062-26NUR80_M01.jpg?v=1780660615",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-amg-gt3-nurburgring-rennen-24h-2026-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Mercedes-AMG"
-  },
-  {
     "modelName": "Audi R8 LMS GT3 evo II Sean Wotherspoon Special Edition",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-043-SEAN_M03_2_-Copy.jpg?v=1780660668",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-audi-r8-lms-gt3-evo-ii-sean-wotherspoon-special-edition-tarmac-works-hobby64",
     "scale": "1/64",
     "series": "HOBBY64",
     "make": "Audi"
-  },
-  {
-    "modelName": "Bentley Continental GT3 Bathurst 12 Hour 2020 Winner #7 Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-030-20BA07_M02_1.jpg?v=1780660714",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-bentley-continental-gt3-bathurst-12-hour-2020-winner-7-special-edition-tarmac-works-x-ixo-models-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Bentley"
-  },
-  {
-    "modelName": "Bentley Continental GT3 Bathurst 12 Hour 2019 #107",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-030-19BA107_M01.jpg?v=1780660799",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-bentley-continental-gt3-bathurst-12-hour-2019-107-tarmac-works-x-ixo-models-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Bentley"
   },
   {
     "modelName": "Lancia Delta HF Integrale Safari Rally 1992 #1",
@@ -768,68 +552,12 @@
     "make": "Audi"
   },
   {
-    "modelName": "Pandem Mazda RX-7 FC3S Yellow",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-066-YL_M02.jpg?v=1780660956",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-pandem-mazda-rx-7-fc3s-yellow-tarmac-works-road64",
-    "scale": "1/64",
-    "series": "ROAD64",
-    "make": "Mazda"
-  },
-  {
     "modelName": "Mitsubishi Fuso Super Great EVA Racing",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64T-TL001-EVA2_M02_1.jpg?v=1780660982",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mitsubishi-fuso-super-great-eva-racing-tarmac-works-truck64-copy",
     "scale": "1/64",
     "series": "TRUCK64",
     "make": "Mitsubishi"
-  },
-  {
-    "modelName": "Koenigsegg Gemera Grey",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL053-GY_M01.jpg?v=1778653209",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-koenigsegg-gemera-grey-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Koenigsegg"
-  },
-  {
-    "modelName": "Mercedes-AMG F1 W14 E Performance Italian Grand Prix 2023 #63 George Russell",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-F064-GR2_M03.jpg?v=1778652508",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-amg-f1-w14-e-performance-italian-grand-prix-2023-63-george-russell-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mercedes-AMG"
-  },
-  {
-    "modelName": "VERTEX Silvia (S 14) - Designed by Joshua Vides",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-018-JV_M01.jpg?v=1778652059",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-silvia-s-14-designed-by-joshua-vides-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Vertex"
-  },
-  {
-    "modelName": "Toyota Supra - Designed by Joshua Vides",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-011-JV_M01.jpg?v=1778663661",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-toyota-supra-designed-by-joshua-vides-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Toyota"
-  },
-  {
-    "modelName": "RWB 993 - Designed by Joshua Vides",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL017-JV_M02.jpg?v=1778650342",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-rwb-993-designed-by-joshua-vides-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "RWB"
-  },
-  {
-    "modelName": "OSK Tools x RWB x Tarmac Works 1/64 RWB 997 Black Bundle Set",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL057-BK_Bundle_Set_a_ba211b46-cf29-4f9e-84b7-a23bbd242c7c.jpg?v=1778644881",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/osk-tools-x-rwb-x-tarmac-works-1-64-rwb-997-black-bundle-set-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "RWB"
   },
   {
     "modelName": "Ford Escort RS Cosworth Tour de Corse - Rallye de France 1993 Winner #3",
@@ -856,78 +584,6 @@
     "make": "Porsche"
   },
   {
-    "modelName": "VERTEX Toyota Aristo JZS161 Silver",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-081-SL_M02.jpg?v=1776074455",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-toyota-aristo-jzs161-silver-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Toyota"
-  },
-  {
-    "modelName": "Nissan Skyline (R32) Widebody HKS with Tarmac Cards Combo Set - Designed by Jon Sibal",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-061-HKS_M01.jpg?v=1776074206",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-nissan-skyline-r32-widebody-hks-with-tarmac-cards-combo-set-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Nissan"
-  },
-  {
-    "modelName": "Mercedes-Benz 190 E 2.3-16 DTM 1988 Johnny Cecotto #44",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-047-88DTM44_M01.jpg?v=1776073946",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-benz-190-e-2-3-16-dtm-1988-johnny-cecotto-44-tarmac-works",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mercedes-Benz"
-  },
-  {
-    "modelName": "Lexus LS400 Flint Grey",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-082-GY_M02.jpg?v=1776073804",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-lexus-ls400-flint-grey-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Lexus"
-  },
-  {
-    "modelName": "Ferrari F40 Black - Event Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-076-BK_M01_1__jpg.jpg?v=1776073449",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-black-event-special-edition-tarmac-works-road64",
-    "scale": "1/64",
-    "series": "ROAD64",
-    "make": "Ferrari"
-  },
-  {
-    "modelName": "Ford Escort RS Cosworth WRC Rallye Sanremo 1994 #15",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-081-94RS15_M01.jpg?v=1776072589",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ford-escort-rs-cosworth-wrc-rallye-sanremo-1994-15-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Ford"
-  },
-  {
-    "modelName": "Porsche 911 GT3 Cup (992) Porsche Mobil 1 Supercup 2024 #01",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-093-24PSC01_M01.jpg?v=1776072361",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-911-gt3-cup-992-porsche-mobil-1-supercup-2024-01-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Porsche"
-  },
-  {
-    "modelName": "FIAT 131 ABARTH Rally Rallye de Portugal - Vinho do Porto 1978 Winner #04",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-094-78RP04_M01.jpg?v=1776072075",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-fiat-131-abarth-rally-rallye-de-portugal-vinho-do-porto-1978-winner-04-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "FIAT"
-  },
-  {
-    "modelName": "Mitsubishi Lancer Evolution VI Tommi Makinen Edition Blue",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-021-TMEB_M01.jpg?v=1778053052",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mitsubishi-lancer-evolution-vi-tommi-makinen-edition-blue-tarmac-works-road64",
-    "scale": "1/64",
-    "series": "ROAD64",
-    "make": "Mitsubishi"
-  },
-  {
     "modelName": "J Collection 1/64 Nissan Skyline 2000GT-R KPGC110 Blue Metallic - COLLAB64",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/JC64-010-BL_M01.jpg?v=1776071670",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/j-collection-1-64-nissan-skyline-2000gt-r-kpgc110-blue-metallic-collab64",
@@ -936,68 +592,12 @@
     "make": "Nissan"
   },
   {
-    "modelName": "Datsun Bluebird 510 Wagon OHIGE no PON",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-026-ONP_M03_2.jpg?v=1774506858",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-datsun-bluebird-510-wagon-ohige-no-pon-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Datsun"
-  },
-  {
-    "modelName": "Mercedes-Benz AMG GT Black Series Green",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-042-GR_M02_5407246d-9deb-40d2-9893-6c1013ad6c0c.jpg?v=1784516198",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-benz-amg-gt-black-series-green-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mercedes-Benz"
-  },
-  {
-    "modelName": "Porsche 911 GT3 (type 996) Yellow",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-069-YL_M01.jpg?v=1774506395",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-911-gt3-type-996-yellow-tarmac-works-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Porsche"
-  },
-  {
     "modelName": "McLaren MCL60 British Grand Prix 2023 Lando Norris",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-F070-LN2_M01.jpg?v=1774506138",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mclaren-mcl60-british-grand-prix-2023-lando-norris-tarmac-works-global64",
     "scale": "1/64",
     "series": "GLOBAL64",
     "make": "McLaren"
-  },
-  {
-    "modelName": "Ferrari F40 GTE 24h of Le Mans 1996",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-088-96LM44_M01.jpg?v=1774501130",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-gte-24h-of-le-mans-1996-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Ferrari"
-  },
-  {
-    "modelName": "RWB 993 Liberty Walk with Container Packaging",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL017-LBWK2_M02.jpg?v=1774500763",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-rwb-993-liberty-walk-with-container-packaging-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Liberty Walk"
-  },
-  {
-    "modelName": "Lancia Delta HF Integrale Monte Carlo Rally 1992 #04 Winner Didier Auriol / Bernard Occelli",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-049-92MCR04_M01.jpg?v=1774500417",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-lancia-delta-hf-integrale-monte-carlo-rally-1992-winner-didier-auriol-bernard-occelli-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Lancia"
-  },
-  {
-    "modelName": "Mercedes-AMG GT3 Bathurst 12h 2025 GruppeM Racing Maro Engel / Mikaël Grenier / Maxime Martin",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-062-25BH888_M02.jpg?v=1774500273",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-amg-gt3-bathurst-12h-2025-gruppem-racing-maro-engel-mikael-grenier-maxime-martin-tarmac-works-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Mercedes-AMG"
   },
   {
     "modelName": "Minichamps 1/64 McLaren Formula 1 Team MCL39 Lando Norris #4 - Winner Australian GP 2025",
@@ -1056,14 +656,6 @@
     "make": "McLaren"
   },
   {
-    "modelName": "Ferrari F40 Red",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-076-RE2_M03.jpg?v=1772092988",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ferrari-f40-red-road64",
-    "scale": "1/64",
-    "series": "ROAD64",
-    "make": "Ferrari"
-  },
-  {
     "modelName": "Audi Quattro Silver - Schuco X Tarmac Works COLLAB64",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64S-025-SL_M01.jpg?v=1772091994",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/schuco-x-tarmac-works-1-64-audi-quattro-silver-collab64",
@@ -1080,35 +672,11 @@
     "make": "Honda"
   },
   {
-    "modelName": "VERTEX Ridge TE3006 Soarer Chrome Red - Tokyo Auto Salon 2026 Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-080-TE3006_M01.jpg?v=1770870521",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-vertex-ridge-te3006-soarer-chrome-red-tokyo-auto-salon-2026-special-edition-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Vertex"
-  },
-  {
-    "modelName": "Nissan Skyline (R32) Widebody Millennium Jade - Designed by Jon Sibal - Tokyo Auto Salon 2026 Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-061-MJ_M01.jpg?v=1770870207",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nissan-skyline-r32-widebody-millennium-jade-special-edition-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Nissan"
-  },
-  {
     "modelName": "Mercedes-AMG F1 W14 E Performance Spanish Grand Prix Tyre Testing 2023 #47 Mick Schumacher",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-F064-MS1_M02.jpg?v=1770869486",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-amg-f1-w14-e-performance-spanish-grand-prix-tyre-testing-2023-mick-schumacher-global64",
     "scale": "1/64",
     "series": "GLOBAL64",
-    "make": "Mercedes-AMG"
-  },
-  {
-    "modelName": "Mercedes-AMG GT3 GT World Challenge Asia 2025 - Beijing Season Finale Craft-Bamboo Racing #77 with Container - Craft-Bamboo Racing Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-062-25CHN77_M01.jpg?v=1770869015",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-amg-gt3-gt-world-challenge-asia-2025-beijing-season-finale-craft-bamboo-racing-77-with-container-craft-bamboo-racing-special-edition-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
     "make": "Mercedes-AMG"
   },
   {
@@ -1126,30 +694,6 @@
     "scale": "1/64",
     "series": "HOBBY64",
     "make": "Toyota"
-  },
-  {
-    "modelName": "RWB 993 ARMY GIRL",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL017-AG_M02_d04d7a99-24fa-4d3f-998f-1da70da3447c.jpg?v=1770868243",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-rwb-993-army-girl",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "RWB"
-  },
-  {
-    "modelName": "Audi R8 LMS GT3 evo II Macau GT Cup - FIA GT World Cup 2024 #10 with Tarmac Cards Combo Set",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-043-24MGP10_M03_4e89ed49-1d01-4519-8a07-739bb888e918.jpg?v=1770868083",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2024-10-with-tarmac-cards-combo-set",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Audi"
-  },
-  {
-    "modelName": "Audi R8 LMS GT3 evo II Macau GT Cup - FIA GT World Cup 2024 Uno Racing #30 with Tarmac Cards Combo Set and Truck Packaging",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-043-24MGP30_M01.jpg?v=1770867570",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2024-uno-racing-30-with-tarmac-cards-and-truck-combo-set",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Audi"
   },
   {
     "modelName": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI 250 GTO 1962 (English Version)",
@@ -1368,14 +912,6 @@
     "make": "Datsun"
   },
   {
-    "modelName": "VERTEX Silvia (S 14) Grey",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-018-GY_M01.jpg?v=1760432184",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-vertex-silvia-s-14-grey-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Vertex"
-  },
-  {
     "modelName": "Saab 900 Turbo Convertible Red",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-067-RE_M03.jpg?v=1760432235",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-saab-900-turbo-convertible-red-global64",
@@ -1408,28 +944,12 @@
     "make": "Honda"
   },
   {
-    "modelName": "Pagani Huayra R Turquoise Carbon Fiber – USA Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL035-TCF_M01.jpg?v=1758605763",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-pagani-huayra-r-turquoise-carbon-fiber-usa-special-edition-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Pagani"
-  },
-  {
     "modelName": "Mercedes-Benz 190 E 2.3-16 Race of Champion 1984 #5 Alain Prost",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-047-84ROC05_M01.jpg?v=1758605273",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-benz-190-e-2-3-16-race-of-champion-1984-alain-prost-5-global64",
     "scale": "1/64",
     "series": "GLOBAL64",
     "make": "Mercedes-Benz"
-  },
-  {
-    "modelName": "Toyota Sprinter Trueno AE86 Widebody Green - Designed by Jon Sibal",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-060-GR_M01a.jpg?v=1758604984",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-green-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Toyota"
   },
   {
     "modelName": "Ferrari 348 Challenge Ferrari 348 Challenge 1993 #02",
@@ -1448,14 +968,6 @@
     "make": "Ferrari"
   },
   {
-    "modelName": "Toyota Sprinter Trueno AE86 Widebody Black/Grey - Designed by Jon Sibal - Malaysia Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-060-BG_M02.jpg?v=1756352602",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-black-grey-malaysia-special-edition-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Toyota"
-  },
-  {
     "modelName": "Mercedes-Benz 190 E 2.3-16 Race of Champion 1984 #11",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-047-84ROC11_M01_62f90100-35dd-4914-8e6f-e39fe13b5589.jpg?v=1756352388",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-benz-190-e-2-3-16-race-of-champion-1984-11-global64",
@@ -1472,28 +984,12 @@
     "make": "Nissan"
   },
   {
-    "modelName": "VERTEX Nissan Silvia S13 Blue/Grey",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-025-PU_M02_1_6817b76f-12aa-4a46-8c3e-7aed3595b43c.jpg?v=1756351682",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-vertex-nissan-silvia-s13-blue-grey-global64-1",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Nissan"
-  },
-  {
     "modelName": "Pagani Utopia Rinascimento",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL055-BI_M01_033bef8d-0f52-4e71-ab05-3dfa2b019a14.jpg?v=1756351336",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-pagani-utopia-rinascimento-global64",
     "scale": "1/64",
     "series": "GLOBAL64",
     "make": "Pagani"
-  },
-  {
-    "modelName": "Mercedes-AMG F1 W12 E Performance Las Vegas Grand Prix Launch Party",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-F037-LV_M02_4af8ea71-287f-453b-907c-1b073e714ccc.jpg?v=1756351104",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-amg-f1-w12-e-performance-las-vegas-grand-prix-launch-party-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mercedes-AMG"
   },
   {
     "modelName": "Toyota Hiace Widebody Toyo Tires",
@@ -1536,14 +1032,6 @@
     "make": "Toyota"
   },
   {
-    "modelName": "RWB 997 Lomianki",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-057-LO_M01.jpg?v=1754291703",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-rwb-997-lomianki-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "RWB"
-  },
-  {
     "modelName": "Ford RS200 White",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64P-001-WH_M02.jpg?v=1754290705",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ford-rs200-white-hobby64",
@@ -1560,36 +1048,12 @@
     "make": ""
   },
   {
-    "modelName": "Mercedes-Benz SLS AMG Coupé Black Series Matte Blue",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-027-MB_M03.jpg?v=1752411056",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-benz-sls-amg-coupe-black-series-matte-blue-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mercedes-Benz"
-  },
-  {
-    "modelName": "Koenigsegg Regera Red Metallic",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL017-RE_M02.jpg?v=1752410767",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-koenigsegg-regera-red-metallic-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Koenigsegg"
-  },
-  {
     "modelName": "Toyota Hilux White",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-041-WH2_M03.jpg?v=1752410393",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-toyota-hilux-white-hobby64-1",
     "scale": "1/64",
     "series": "HOBBY64",
     "make": "Toyota"
-  },
-  {
-    "modelName": "Nissan NISMO GT-R LM 24h of Le Mans 1995 Presentation #23",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-067-95LM23_M03.jpg?v=1752410207",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nissan-nismo-gt-r-lm-24h-of-le-mans-1995-presentation-23-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Nissan"
   },
   {
     "modelName": "Ferrari F355 Challenge Ferrari F355 Challenge 1999 #82",
@@ -1608,14 +1072,6 @@
     "make": "Porsche"
   },
   {
-    "modelName": "Ferrari 348 Challenge Yellow",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-082-YL_M01.jpg?v=1752409614",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ferrari-348-challenge-yellow-road64",
-    "scale": "1/64",
-    "series": "ROAD64",
-    "make": "Ferrari"
-  },
-  {
     "modelName": "Honda Ballade Sports MUGEN CR-X PRO White",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL058-WH_M02.jpg?v=1751429071",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-honda-ballade-sports-mugen-cr-x-pro-white-global64",
@@ -1630,22 +1086,6 @@
     "scale": "1/64",
     "series": "GLOBAL64",
     "make": "Mercedes-AMG"
-  },
-  {
-    "modelName": "Bisimoto Porsche 935 K3V with Tarmac Cards Combo Set",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-079-K3V_M03.jpg?v=1751425839",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-bisimoto-porsche-935-k3v-with-tarmac-cards-combo-set-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Porsche"
-  },
-  {
-    "modelName": "Nissan NISMO GT-R LM 24h of Le Mans 1995 #22",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-067-95LM22_M02.jpg?v=1751424523",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nissan-nismo-gt-r-lm-24h-of-le-mans-1995-22-hobby64-1",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Nissan"
   },
   {
     "modelName": "Ferrari F355 Challenge Presentation",
@@ -1704,36 +1144,12 @@
     "make": "Toyota"
   },
   {
-    "modelName": "NISMO GT-R LM (1995 Launch Ver.)",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-067-TC_M01.jpg?v=1749441361",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nismo-gt-r-lm-1995-launch-ver-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": ""
-  },
-  {
     "modelName": "Datsun 510 OG Beer",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-052-OG_M01.jpg?v=1749440956",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-datsun-510-og-hobby64",
     "scale": "1/64",
     "series": "HOBBY64",
     "make": "Datsun"
-  },
-  {
-    "modelName": "Ferrari 458 Italia GT3 White",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-074-WH_M02.jpg?v=1749440763",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ferrari-458-italia-gt3-white-road64",
-    "scale": "1/64",
-    "series": "ROAD64",
-    "make": "Ferrari"
-  },
-  {
-    "modelName": "Liberty Walk Mitsubishi Fuso Super Great LB-TRUCKS Light Blue",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64T-TL001-LBS_M01.jpg?v=1749440537",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-fuso-super-great-lb-trucks-truck64",
-    "scale": "1/64",
-    "series": "TRUCK64",
-    "make": "Liberty Walk"
   },
   {
     "modelName": "Porsche 917 KH Test Car #22 - Curitiba64",
@@ -1776,14 +1192,6 @@
     "make": "Mercedes-AMG"
   },
   {
-    "modelName": "Datsun 510 Police Car",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-052-PC_M02.jpg?v=1746157897",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-datsun-510-police-car-road64",
-    "scale": "1/64",
-    "series": "ROAD64",
-    "make": "Datsun"
-  },
-  {
     "modelName": "Ferrari F355 Challenge Yellow",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-083-YL_M01.jpg?v=1746157628",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ferrari-f355-challenge-yellow-road64",
@@ -1808,28 +1216,12 @@
     "make": "Porsche"
   },
   {
-    "modelName": "Mercedes-Benz S-Class Wald Alabaster White - Lamley Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-072-WH_M01.jpg?v=1744688515",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-benz-s-class-wald-alabaster-white-lamley-special-edition-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mercedes-Benz"
-  },
-  {
     "modelName": "Porsche 718 Spyder RS Mint Green",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64MC-008-MG_M01.jpg?v=1773667210",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/minichamps-x-tarmac-works-1-64-porsche-718-spyder-rs-mint-green-collab64",
     "scale": "1/64",
     "series": "COLLAB64",
     "make": "Porsche"
-  },
-  {
-    "modelName": "Mitsubishi Lancer RS Evolution III White - Lamley Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-050-RS_M02_9b3f9f97-8ee7-4cec-bb13-251dcc33cb7d.jpg?v=1743040841",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-lancer-rs-evolution-iii-white-lamley-special-edition-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mitsubishi"
   },
   {
     "modelName": "Ferrari 348 Challenge Presentation",
@@ -1864,36 +1256,12 @@
     "make": "Porsche"
   },
   {
-    "modelName": "Volvo 240 Turbo Thai Group A Championship Bira Circuit Pattaya Winner 1988 #1",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-050-88THA01_M02.jpg?v=1740976583",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-volvo-240-turbo-thai-group-a-championship-bira-circuit-pattaya-winner-1988-1-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Volvo"
-  },
-  {
-    "modelName": "J Collection 1/64 Nissan Skyline GT-R (BNR32) Red",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/JC64-008-RD_M02.jpg?v=1740733402",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/j-collection-1-64-nissan-skyline-gt-r-bnr32-red",
-    "scale": "1/64",
-    "series": "",
-    "make": "Nissan"
-  },
-  {
     "modelName": "Opel Kadett Gsi Blue Metallic",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-065-BL_M02.jpg?v=1738816610",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-opel-kadett-gsi-blue-metallic-global64",
     "scale": "1/64",
     "series": "GLOBAL64",
     "make": "Opel"
-  },
-  {
-    "modelName": "Ferrari 488 GTE 24h of Le Mans 2023 #57",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-071-23LM57_M02.jpg?v=1738813851",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ferrari-488-gte-24h-of-le-mans-2023-57-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Ferrari"
   },
   {
     "modelName": "Datsun 510 SCCA National Championship 1973 #38",
@@ -1910,14 +1278,6 @@
     "scale": "1/64",
     "series": "TRUCK64",
     "make": "Mitsubishi"
-  },
-  {
-    "modelName": "Toyota Sprinter Trueno AE86 Widebody TRD",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-060-TRD_M01.jpg?v=1734339419",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-trd-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Toyota"
   },
   {
     "modelName": "Mercedes-Benz S 55 AMG Bordeaux Red Metallic",
@@ -1960,14 +1320,6 @@
     "make": "Datsun"
   },
   {
-    "modelName": "Mitsubishi Lancer GSR Evolution II Red with Tarmac Cards",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-049-RE_M02.jpg?v=1732249622",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-lancer-gsr-evolution-ii-red-with-tarmac-cards-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mitsubishi"
-  },
-  {
     "modelName": "Toyota Hilux AXCR 2017 with Truck Packaging",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-041-FAL_M03.jpg?v=1773649281",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-toyota-hilux-axcr-2017-with-truck-hobby64",
@@ -1976,28 +1328,12 @@
     "make": "Toyota"
   },
   {
-    "modelName": "RWB Backdate Violetta idlers 12 hours 2016",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-046-VI_M01.jpg?v=1732249061",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-rwb-backdate-violetta-idlers-12-hours-2016-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "RWB"
-  },
-  {
     "modelName": "Volvo 240 Turbo ETCC Zolder 1984 Winner Ulf Granberg / Robert L. Kvist #22",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-050-84ETC22_M01.jpg?v=1732248778",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-volvo-240-turbo-etcc-zolder-1984-winner-ulf-granberg-robert-l-kvist-22-hobby64",
     "scale": "1/64",
     "series": "HOBBY64",
     "make": "Volvo"
-  },
-  {
-    "modelName": "Mitsubishi Fuso Canter Mobile Display Truck",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64T-TL002-DW_M01.jpg?v=1732247890",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-fuso-canter-mobile-display-truck-truck64",
-    "scale": "1/64",
-    "series": "TRUCK64",
-    "make": "Mitsubishi"
   },
   {
     "modelName": "Ferrari F355 Challenge Macau Super Car Race 1994 Winner #01 Charles Kwan Special Edition",
@@ -2011,14 +1347,6 @@
     "modelName": "Mitsubishi Lancer GSR Evolution Silver Special Edition with Tarmac Cards",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-048-SL_M01.jpg?v=1730706122",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-lancer-gsr-evolution-silver-special-edition-with-tarmac-cards-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mitsubishi"
-  },
-  {
-    "modelName": "Mitsubishi Lancer RS Evolution White",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-048-RS_M02.jpg?v=1730703767",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-lancer-rs-evolution-white-global64",
     "scale": "1/64",
     "series": "GLOBAL64",
     "make": "Mitsubishi"
@@ -2064,14 +1392,6 @@
     "make": "Mitsubishi"
   },
   {
-    "modelName": "Tarmac Works 1/64 Mercedes-Benz SL 500 Koenig Specials Silver - GLOBAL64",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-045-SL_M01.jpg?v=1727163573",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-benz-sl-500-koenig-specials-silver-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Mercedes-Benz"
-  },
-  {
     "modelName": "Pandem Mazda RX-7 FC3S White / purple",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-066-WP_M03.jpg?v=1792604236",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-pandem-mazda-rx-7-fc3s-white-purple-hobby64",
@@ -2102,14 +1422,6 @@
     "scale": "1/64",
     "series": "ROAD64",
     "make": "Toyota"
-  },
-  {
-    "modelName": "Mercedes-AMG G 63 Camping",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-040-CAMP_M01.jpg?v=1722747034",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-amg-g-63-camping-road64",
-    "scale": "1/64",
-    "series": "ROAD64",
-    "make": "Mercedes-AMG"
   },
   {
     "modelName": "Toyota Supra Turbo (MA70) ETCC 1987 #15",
@@ -2150,22 +1462,6 @@
     "scale": "1/64",
     "series": "GLOBAL64",
     "make": "Alfa Romeo"
-  },
-  {
-    "modelName": "Dodge Van Yellow",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL032-YL_M02.jpg?v=1715659053",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-dodge-van-yellow-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Dodge"
-  },
-  {
-    "modelName": "A'PEXi Stage-D FD RX-7",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/ReplyTemplate_Revised.jpg?v=1715658628",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-apexi-stage-d-fd-rx-7-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": ""
   },
   {
     "modelName": "J Collection 1/64 Nissan Silvia S13 Blue/Grey - GLOBAL64",
@@ -2232,14 +1528,6 @@
     "make": "Toyota"
   },
   {
-    "modelName": "Renault 5 Turbo Monte Carlo Rally 1981 #9 Winner",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL060-81MCR09_M01.jpg?v=1787738989",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works1-64-renault-5-turbo-monte-carlo-rally-1981-9-winner-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Renault"
-  },
-  {
     "modelName": "Pagani Huayra BC Bianco Benny",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL014-WH_M02.jpg?v=1787739721",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-pagani-huayra-bc-bianco-benny-global64",
@@ -2254,22 +1542,6 @@
     "scale": "1/64",
     "series": "HOBBY64",
     "make": "Toyota"
-  },
-  {
-    "modelName": "Nissan Skyline 2000 GT-R (KPGC10) Silver",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-043-SL_a2.jpg?v=1700559989",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nissan-skyline-2000-gt-r-kpgc10-silver-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Nissan"
-  },
-  {
-    "modelName": "Alfa Romeo Giulia GTA Red / White",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL031-RW_a1.jpg?v=1700559772",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-alfa-romeo-giulia-gta-red-white-global64",
-    "scale": "1/64",
-    "series": "GLOBAL64",
-    "make": "Alfa Romeo"
   },
   {
     "modelName": "Mitsubishi Starion Silver / Dark Red",
@@ -2294,22 +1566,6 @@
     "scale": "1/64",
     "series": "HOBBY64",
     "make": "Subaru"
-  },
-  {
-    "modelName": "Toyota Supra RZ Logitech G AURORA with Container - Logitech Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-011-LGT22_30_a.jpg?v=1697598375",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/logitech-2-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Toyota"
-  },
-  {
-    "modelName": "Mitsubishi Lancer Evo X Logitech G NEXT DIMENSION with Container - Logitech Special Edition",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-004-LGT22_40_a.jpg?v=1697598589",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/logitech-1-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Mitsubishi"
   },
   {
     "modelName": "Land Rover Defender 90 Silver Metallic",
@@ -2350,14 +1606,6 @@
     "scale": "1/64",
     "series": "COLLAB64",
     "make": "Volkswagen"
-  },
-  {
-    "modelName": "American Diorama 1/64 Figures Set - Family Adventure - MIJO Exclusives",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/AD-76513MJ.jpg?v=1684138248",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/american-diorama-1-64-figures-set-family-adventure-mijo-exclusives",
-    "scale": "1/64",
-    "series": "",
-    "make": ""
   },
   {
     "modelName": "Model Car Collection VOL.1 - 6 Cars Set with Volkswagen Type II (T2) Panel Van Special Edition",
@@ -2552,14 +1800,6 @@
     "make": "Pagani"
   },
   {
-    "modelName": "Ford Sierra RS500 Cosworth Macau Guia Race 1989 #8 Winner",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/products/T64-058-89MGP08_a1.jpg?v=1655455039",
-    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ford-sierra-rs500-cosworth-macau-guia-race-1989-8-winner-hobby64",
-    "scale": "1/64",
-    "series": "HOBBY64",
-    "make": "Ford"
-  },
-  {
     "modelName": "Land Rover Defender 110 TRēK Edition",
     "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/products/T64G-020-TREX_a.jpg?v=1653904581",
     "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-land-rover-defender-110-trek-edition-global64",
@@ -2670,6 +1910,766 @@
     "scale": "1/64",
     "series": "",
     "make": "Honda"
+  },
+  {
+    "modelName": "HKS Toyota GR86 Grey with Oil Can",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-038-GY_d.jpg?v=1789918554",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-hks-toyota-gr86-grey-with-oil-can-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Toyota"
+  },
+  {
+    "modelName": "RWB 993 Karajishi Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL017-KJ_M01.jpg?v=1789920067",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-rwb-993-karajishi-special-edition-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "RWB"
+  },
+  {
+    "modelName": "Porsche 911 GT3 R Suzuka 1000km - Intercontinental GT Challenge 2025 - Phantom Global Racing #13 with Tarmac Cards",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-084-25SUZ13_M01.jpg?v=1789920275",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-911-gt3-r-suzuka-1000km-intercontinental-gt-challenge-2025-phantom-global-racing-13-with-tarmac-cards-tarmac-works-x-ixo-models-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Porsche"
+  },
+  {
+    "modelName": "Ferrari F40 LM Chrome Blue",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-075-BC_M03.jpg?v=1789921047",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-lm-chrome-blue-tarmac-works-x-ixo-models-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Mitsubishi Fuso Super Great LB-TRUCKS",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64T-TL001-LBY_M02.jpg?v=1787910241",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mitsubishi-fuso-super-great-lb-trucks-tarmac-works-truck64",
+    "scale": "1/64",
+    "series": "TRUCK64",
+    "make": "Mitsubishi"
+  },
+  {
+    "modelName": "Porsche 928 S Red",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-083-RE_M02.jpg?v=1786047993",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-928-s-red-tarmac-works-x-ixo-models-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Porsche"
+  },
+  {
+    "modelName": "McLaren MCL60 Japanese Grand Prix 2023 #81 Oscar Piastri",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-F070-OP3_M03.jpg?v=1786048153",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mclaren-mcl60-japanese-grand-prix-2023-81-oscar-piastri-tarmac-works-x-ixo-models-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "McLaren"
+  },
+  {
+    "modelName": "LB-WORKS 720S White",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-106-WH_M01.jpg?v=1786048242",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-lb-works-720s-white-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": ""
+  },
+  {
+    "modelName": "LB-WORKS 720S Black",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-106-BK_M03.jpg?v=1786048300",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-lb-works-720s-black-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": ""
+  },
+  {
+    "modelName": "Ferrari F40 GTE Red",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-088-RE_M03.jpg?v=1786048389",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-gte-red-tarmac-works-x-ixo-models-road64",
+    "scale": "1/64",
+    "series": "ROAD64",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Volkswagen T3 Van GRS - Schuco x Tarmac Works COLLAB64",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64S-001-GRS_M01.jpg?v=1786048439",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-volkswagen-t3-van-grs-schuco-x-tarmac-works-collab64",
+    "scale": "1/64",
+    "series": "COLLAB64",
+    "make": "Volkswagen"
+  },
+  {
+    "modelName": "Mercedes-Benz AMG GT Black Series Grey",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-042-GY_M01.jpg?v=1784516349",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-benz-amg-gt-black-series-grey-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mercedes-Benz"
+  },
+  {
+    "modelName": "Pandem Toyota GR Yaris Toy Story - 30th Anniversary with Tarmac Cards",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-080-TS2_M03_1.jpg?v=1784516842",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-pandem-toyota-gr-yaris-toy-story-30th-anniversary-with-tarmac-cards-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "PANDEM"
+  },
+  {
+    "modelName": "RWB 930 Southern Cross",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL015-SC_M01.jpg?v=1784538151",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-rwb-930-southern-cross-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "RWB"
+  },
+  {
+    "modelName": "GRAMS28 Mars Rover 944 - Schuco x Tarmac Works COLLAB64",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64S-018-G28_a.jpg?v=1784539751",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-grams28-mars-rover-collab64-schuco-x-tarmac-works",
+    "scale": "1/64",
+    "series": "COLLAB64",
+    "make": ""
+  },
+  {
+    "modelName": "Ford Mustang GTD Red",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-086-RE_M02.jpg?v=1782462227",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ford-mustang-gtd-red-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Ford"
+  },
+  {
+    "modelName": "VERTEX Silvia (S 15) Mickey Mouse",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-023-MK_M01.jpg?v=1782461225",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-silvia-s-15-mickey-mouse-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Vertex"
+  },
+  {
+    "modelName": "VERTEX Silvia (S 14) Minnie Mouse",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-018-MN_M01.jpg?v=1782460928",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-silvia-s-14-minnie-mouse-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Vertex"
+  },
+  {
+    "modelName": "VERTEX Toyota Aristo JZS161 Red with Tarmac Cards",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-081-RE_M02_-_Copy.jpg?v=1783481288",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-toyota-aristo-jzs161-red-with-tarmac-cards-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Toyota"
+  },
+  {
+    "modelName": "Porsche 911 GT3 R GT World Challenge Asia 2025 Phantom Global Racing #13 with Tarmac Cards",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-084-25FUJ13_M03.jpg?v=1782458436",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-911-gt3-r-gt-world-challenge-asia-2025-phantom-global-racing-13-with-tarmac-cards-tarmac-works-x-ixo-models-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Porsche"
+  },
+  {
+    "modelName": "Ferrari F40 LM Red",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-075-RE2_M01.jpg?v=1782453925",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-lm-red-tarmac-works-x-ixo-models-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Koenigsegg One:1 Silver",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL054-SL_M02_f49c485b-0b7a-4077-a2db-a0ee1df682e6.jpg?v=1780660148",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-koenigsegg-one-1-silver-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Koenigsegg"
+  },
+  {
+    "modelName": "Vertex Ridge TE3005 Soarer with Tarmac Cards - GLOBAL64",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-080-TE3005_M02.jpg?v=1780660275",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-ridge-te3005-soarer-with-tarmac-cards-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Vertex"
+  },
+  {
+    "modelName": "Mazda RX-7 VeilSide Fortune7 Blue",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-075-BL_M01.jpg?v=1780660340",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mazda-rx-7-veilside-fortune7-blue-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mazda"
+  },
+  {
+    "modelName": "Mercedes-AMG GT3 Nürburgring Rennen 24h 2026",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-062-26NUR80_M01.jpg?v=1780660615",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-amg-gt3-nurburgring-rennen-24h-2026-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Mercedes-AMG"
+  },
+  {
+    "modelName": "Bentley Continental GT3 Bathurst 12 Hour 2020 Winner #7 Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-030-20BA07_M02_1.jpg?v=1780660714",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-bentley-continental-gt3-bathurst-12-hour-2020-winner-7-special-edition-tarmac-works-x-ixo-models-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Bentley"
+  },
+  {
+    "modelName": "Bentley Continental GT3 Bathurst 12 Hour 2019 #107",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-030-19BA107_M01.jpg?v=1780660799",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-bentley-continental-gt3-bathurst-12-hour-2019-107-tarmac-works-x-ixo-models-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Bentley"
+  },
+  {
+    "modelName": "Pandem Mazda RX-7 FC3S Yellow",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-066-YL_M02.jpg?v=1780660956",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-pandem-mazda-rx-7-fc3s-yellow-tarmac-works-road64",
+    "scale": "1/64",
+    "series": "ROAD64",
+    "make": "Mazda"
+  },
+  {
+    "modelName": "Koenigsegg Gemera Grey",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL053-GY_M01.jpg?v=1778653209",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-koenigsegg-gemera-grey-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Koenigsegg"
+  },
+  {
+    "modelName": "Mercedes-AMG F1 W14 E Performance Italian Grand Prix 2023 #63 George Russell",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-F064-GR2_M03.jpg?v=1778652508",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-amg-f1-w14-e-performance-italian-grand-prix-2023-63-george-russell-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mercedes-AMG"
+  },
+  {
+    "modelName": "VERTEX Silvia (S 14) - Designed by Joshua Vides",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-018-JV_M01.jpg?v=1778652059",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-silvia-s-14-designed-by-joshua-vides-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Vertex"
+  },
+  {
+    "modelName": "Toyota Supra - Designed by Joshua Vides",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-011-JV_M01.jpg?v=1778663661",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-toyota-supra-designed-by-joshua-vides-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Toyota"
+  },
+  {
+    "modelName": "RWB 993 - Designed by Joshua Vides",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL017-JV_M02.jpg?v=1778650342",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-rwb-993-designed-by-joshua-vides-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "RWB"
+  },
+  {
+    "modelName": "OSK Tools x RWB x Tarmac Works 1/64 RWB 997 Black Bundle Set",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL057-BK_Bundle_Set_a_ba211b46-cf29-4f9e-84b7-a23bbd242c7c.jpg?v=1778644881",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/osk-tools-x-rwb-x-tarmac-works-1-64-rwb-997-black-bundle-set-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "RWB"
+  },
+  {
+    "modelName": "VERTEX Toyota Aristo JZS161 Silver",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-081-SL_M02.jpg?v=1776074455",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-vertex-toyota-aristo-jzs161-silver-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Toyota"
+  },
+  {
+    "modelName": "Nissan Skyline (R32) Widebody HKS with Tarmac Cards Combo Set - Designed by Jon Sibal",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-061-HKS_M01.jpg?v=1776074206",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-nissan-skyline-r32-widebody-hks-with-tarmac-cards-combo-set-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Nissan"
+  },
+  {
+    "modelName": "Mercedes-Benz 190 E 2.3-16 DTM 1988 Johnny Cecotto #44",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-047-88DTM44_M01.jpg?v=1776073946",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-benz-190-e-2-3-16-dtm-1988-johnny-cecotto-44-tarmac-works",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mercedes-Benz"
+  },
+  {
+    "modelName": "Lexus LS400 Flint Grey",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-082-GY_M02.jpg?v=1776073804",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-lexus-ls400-flint-grey-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Lexus"
+  },
+  {
+    "modelName": "Ferrari F40 Black - Event Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-076-BK_M01_1__jpg.jpg?v=1776073449",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-black-event-special-edition-tarmac-works-road64",
+    "scale": "1/64",
+    "series": "ROAD64",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Ford Escort RS Cosworth WRC Rallye Sanremo 1994 #15",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-081-94RS15_M01.jpg?v=1776072589",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ford-escort-rs-cosworth-wrc-rallye-sanremo-1994-15-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Ford"
+  },
+  {
+    "modelName": "Porsche 911 GT3 Cup (992) Porsche Mobil 1 Supercup 2024 #01",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-093-24PSC01_M01.jpg?v=1776072361",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-911-gt3-cup-992-porsche-mobil-1-supercup-2024-01-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Porsche"
+  },
+  {
+    "modelName": "FIAT 131 ABARTH Rally Rallye de Portugal - Vinho do Porto 1978 Winner #04",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-094-78RP04_M01.jpg?v=1776072075",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-fiat-131-abarth-rally-rallye-de-portugal-vinho-do-porto-1978-winner-04-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "FIAT"
+  },
+  {
+    "modelName": "Mitsubishi Lancer Evolution VI Tommi Makinen Edition Blue",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-021-TMEB_M01.jpg?v=1778053052",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mitsubishi-lancer-evolution-vi-tommi-makinen-edition-blue-tarmac-works-road64",
+    "scale": "1/64",
+    "series": "ROAD64",
+    "make": "Mitsubishi"
+  },
+  {
+    "modelName": "Datsun Bluebird 510 Wagon OHIGE no PON",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-026-ONP_M03_2.jpg?v=1774506858",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-datsun-bluebird-510-wagon-ohige-no-pon-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Datsun"
+  },
+  {
+    "modelName": "Mercedes-Benz AMG GT Black Series Green",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-042-GR_M02_5407246d-9deb-40d2-9893-6c1013ad6c0c.jpg?v=1784516198",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-benz-amg-gt-black-series-green-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mercedes-Benz"
+  },
+  {
+    "modelName": "Porsche 911 GT3 (type 996) Yellow",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-069-YL_M01.jpg?v=1774506395",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-porsche-911-gt3-type-996-yellow-tarmac-works-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Porsche"
+  },
+  {
+    "modelName": "Ferrari F40 GTE 24h of Le Mans 1996",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-088-96LM44_M01.jpg?v=1774501130",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-ferrari-f40-gte-24h-of-le-mans-1996-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "RWB 993 Liberty Walk with Container Packaging",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL017-LBWK2_M02.jpg?v=1774500763",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-rwb-993-liberty-walk-with-container-packaging-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Liberty Walk"
+  },
+  {
+    "modelName": "Lancia Delta HF Integrale Monte Carlo Rally 1992 #04 Winner Didier Auriol / Bernard Occelli",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-049-92MCR04_M01.jpg?v=1774500417",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-lancia-delta-hf-integrale-monte-carlo-rally-1992-winner-didier-auriol-bernard-occelli-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Lancia"
+  },
+  {
+    "modelName": "Mercedes-AMG GT3 Bathurst 12h 2025 GruppeM Racing Maro Engel / Mikaël Grenier / Maxime Martin",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-062-25BH888_M02.jpg?v=1774500273",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/1-64-mercedes-amg-gt3-bathurst-12h-2025-gruppem-racing-maro-engel-mikael-grenier-maxime-martin-tarmac-works-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Mercedes-AMG"
+  },
+  {
+    "modelName": "Ferrari F40 Red",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-076-RE2_M03.jpg?v=1772092988",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ferrari-f40-red-road64",
+    "scale": "1/64",
+    "series": "ROAD64",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "VERTEX Ridge TE3006 Soarer Chrome Red - Tokyo Auto Salon 2026 Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-080-TE3006_M01.jpg?v=1770870521",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-vertex-ridge-te3006-soarer-chrome-red-tokyo-auto-salon-2026-special-edition-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Vertex"
+  },
+  {
+    "modelName": "Nissan Skyline (R32) Widebody Millennium Jade - Designed by Jon Sibal - Tokyo Auto Salon 2026 Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-061-MJ_M01.jpg?v=1770870207",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nissan-skyline-r32-widebody-millennium-jade-special-edition-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Nissan"
+  },
+  {
+    "modelName": "Mercedes-AMG GT3 GT World Challenge Asia 2025 - Beijing Season Finale Craft-Bamboo Racing #77 with Container - Craft-Bamboo Racing Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-062-25CHN77_M01.jpg?v=1770869015",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-amg-gt3-gt-world-challenge-asia-2025-beijing-season-finale-craft-bamboo-racing-77-with-container-craft-bamboo-racing-special-edition-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Mercedes-AMG"
+  },
+  {
+    "modelName": "RWB 993 ARMY GIRL",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL017-AG_M02_d04d7a99-24fa-4d3f-998f-1da70da3447c.jpg?v=1770868243",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-rwb-993-army-girl",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "RWB"
+  },
+  {
+    "modelName": "Audi R8 LMS GT3 evo II Macau GT Cup - FIA GT World Cup 2024 #10 with Tarmac Cards Combo Set",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-043-24MGP10_M03_4e89ed49-1d01-4519-8a07-739bb888e918.jpg?v=1770868083",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2024-10-with-tarmac-cards-combo-set",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Audi"
+  },
+  {
+    "modelName": "Audi R8 LMS GT3 evo II Macau GT Cup - FIA GT World Cup 2024 Uno Racing #30 with Tarmac Cards Combo Set and Truck Packaging",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-043-24MGP30_M01.jpg?v=1770867570",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2024-uno-racing-30-with-tarmac-cards-and-truck-combo-set",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Audi"
+  },
+  {
+    "modelName": "VERTEX Silvia (S 14) Grey",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-018-GY_M01.jpg?v=1760432184",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-vertex-silvia-s-14-grey-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Vertex"
+  },
+  {
+    "modelName": "Pagani Huayra R Turquoise Carbon Fiber – USA Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL035-TCF_M01.jpg?v=1758605763",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-pagani-huayra-r-turquoise-carbon-fiber-usa-special-edition-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Pagani"
+  },
+  {
+    "modelName": "Toyota Sprinter Trueno AE86 Widebody Green - Designed by Jon Sibal",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-060-GR_M01a.jpg?v=1758604984",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-green-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Toyota"
+  },
+  {
+    "modelName": "Toyota Sprinter Trueno AE86 Widebody Black/Grey - Designed by Jon Sibal - Malaysia Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-060-BG_M02.jpg?v=1756352602",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-black-grey-malaysia-special-edition-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Toyota"
+  },
+  {
+    "modelName": "VERTEX Nissan Silvia S13 Blue/Grey",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-025-PU_M02_1_6817b76f-12aa-4a46-8c3e-7aed3595b43c.jpg?v=1756351682",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-vertex-nissan-silvia-s13-blue-grey-global64-1",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Nissan"
+  },
+  {
+    "modelName": "Mercedes-AMG F1 W12 E Performance Las Vegas Grand Prix Launch Party",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-F037-LV_M02_4af8ea71-287f-453b-907c-1b073e714ccc.jpg?v=1756351104",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-amg-f1-w12-e-performance-las-vegas-grand-prix-launch-party-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mercedes-AMG"
+  },
+  {
+    "modelName": "RWB 997 Lomianki",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-057-LO_M01.jpg?v=1754291703",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-rwb-997-lomianki-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "RWB"
+  },
+  {
+    "modelName": "Mercedes-Benz SLS AMG Coupé Black Series Matte Blue",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-027-MB_M03.jpg?v=1752411056",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-benz-sls-amg-coupe-black-series-matte-blue-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mercedes-Benz"
+  },
+  {
+    "modelName": "Koenigsegg Regera Red Metallic",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL017-RE_M02.jpg?v=1752410767",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-koenigsegg-regera-red-metallic-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Koenigsegg"
+  },
+  {
+    "modelName": "Nissan NISMO GT-R LM 24h of Le Mans 1995 Presentation #23",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-067-95LM23_M03.jpg?v=1752410207",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nissan-nismo-gt-r-lm-24h-of-le-mans-1995-presentation-23-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Nissan"
+  },
+  {
+    "modelName": "Ferrari 348 Challenge Yellow",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-082-YL_M01.jpg?v=1752409614",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ferrari-348-challenge-yellow-road64",
+    "scale": "1/64",
+    "series": "ROAD64",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Bisimoto Porsche 935 K3V with Tarmac Cards Combo Set",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-079-K3V_M03.jpg?v=1751425839",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-bisimoto-porsche-935-k3v-with-tarmac-cards-combo-set-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Porsche"
+  },
+  {
+    "modelName": "Nissan NISMO GT-R LM 24h of Le Mans 1995 #22",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-067-95LM22_M02.jpg?v=1751424523",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nissan-nismo-gt-r-lm-24h-of-le-mans-1995-22-hobby64-1",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Nissan"
+  },
+  {
+    "modelName": "NISMO GT-R LM (1995 Launch Ver.)",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-067-TC_M01.jpg?v=1749441361",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nismo-gt-r-lm-1995-launch-ver-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": ""
+  },
+  {
+    "modelName": "Ferrari 458 Italia GT3 White",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-074-WH_M02.jpg?v=1749440763",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ferrari-458-italia-gt3-white-road64",
+    "scale": "1/64",
+    "series": "ROAD64",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Liberty Walk Mitsubishi Fuso Super Great LB-TRUCKS Light Blue",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64T-TL001-LBS_M01.jpg?v=1749440537",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-fuso-super-great-lb-trucks-truck64",
+    "scale": "1/64",
+    "series": "TRUCK64",
+    "make": "Liberty Walk"
+  },
+  {
+    "modelName": "Datsun 510 Police Car",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-052-PC_M02.jpg?v=1746157897",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-datsun-510-police-car-road64",
+    "scale": "1/64",
+    "series": "ROAD64",
+    "make": "Datsun"
+  },
+  {
+    "modelName": "Mercedes-Benz S-Class Wald Alabaster White - Lamley Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-072-WH_M01.jpg?v=1744688515",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-benz-s-class-wald-alabaster-white-lamley-special-edition-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mercedes-Benz"
+  },
+  {
+    "modelName": "Mitsubishi Lancer RS Evolution III White - Lamley Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-050-RS_M02_9b3f9f97-8ee7-4cec-bb13-251dcc33cb7d.jpg?v=1743040841",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-lancer-rs-evolution-iii-white-lamley-special-edition-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mitsubishi"
+  },
+  {
+    "modelName": "Volvo 240 Turbo Thai Group A Championship Bira Circuit Pattaya Winner 1988 #1",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-050-88THA01_M02.jpg?v=1740976583",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-volvo-240-turbo-thai-group-a-championship-bira-circuit-pattaya-winner-1988-1-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Volvo"
+  },
+  {
+    "modelName": "J Collection 1/64 Nissan Skyline GT-R (BNR32) Red",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/JC64-008-RD_M02.jpg?v=1740733402",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/j-collection-1-64-nissan-skyline-gt-r-bnr32-red",
+    "scale": "1/64",
+    "series": "",
+    "make": "Nissan"
+  },
+  {
+    "modelName": "Ferrari 488 GTE 24h of Le Mans 2023 #57",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-071-23LM57_M02.jpg?v=1738813851",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ferrari-488-gte-24h-of-le-mans-2023-57-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Toyota Sprinter Trueno AE86 Widebody TRD",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-060-TRD_M01.jpg?v=1734339419",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-trd-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Toyota"
+  },
+  {
+    "modelName": "Mitsubishi Lancer GSR Evolution II Red with Tarmac Cards",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-049-RE_M02.jpg?v=1732249622",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-lancer-gsr-evolution-ii-red-with-tarmac-cards-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mitsubishi"
+  },
+  {
+    "modelName": "RWB Backdate Violetta idlers 12 hours 2016",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-046-VI_M01.jpg?v=1732249061",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-rwb-backdate-violetta-idlers-12-hours-2016-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "RWB"
+  },
+  {
+    "modelName": "Mitsubishi Fuso Canter Mobile Display Truck",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64T-TL002-DW_M01.jpg?v=1732247890",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-fuso-canter-mobile-display-truck-truck64",
+    "scale": "1/64",
+    "series": "TRUCK64",
+    "make": "Mitsubishi"
+  },
+  {
+    "modelName": "Mitsubishi Lancer RS Evolution White",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-048-RS_M02.jpg?v=1730703767",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mitsubishi-lancer-rs-evolution-white-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mitsubishi"
+  },
+  {
+    "modelName": "Tarmac Works 1/64 Mercedes-Benz SL 500 Koenig Specials Silver - GLOBAL64",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-045-SL_M01.jpg?v=1727163573",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-benz-sl-500-koenig-specials-silver-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Mercedes-Benz"
+  },
+  {
+    "modelName": "Mercedes-AMG G 63 Camping",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64R-040-CAMP_M01.jpg?v=1722747034",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-mercedes-amg-g-63-camping-road64",
+    "scale": "1/64",
+    "series": "ROAD64",
+    "make": "Mercedes-AMG"
+  },
+  {
+    "modelName": "Dodge Van Yellow",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL032-YL_M02.jpg?v=1715659053",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-dodge-van-yellow-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Dodge"
+  },
+  {
+    "modelName": "A'PEXi Stage-D FD RX-7",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/ReplyTemplate_Revised.jpg?v=1715658628",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-apexi-stage-d-fd-rx-7-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": ""
+  },
+  {
+    "modelName": "Renault 5 Turbo Monte Carlo Rally 1981 #9 Winner",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-TL060-81MCR09_M01.jpg?v=1787738989",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works1-64-renault-5-turbo-monte-carlo-rally-1981-9-winner-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Renault"
+  },
+  {
+    "modelName": "Nissan Skyline 2000 GT-R (KPGC10) Silver",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-043-SL_a2.jpg?v=1700559989",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-nissan-skyline-2000-gt-r-kpgc10-silver-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Nissan"
+  },
+  {
+    "modelName": "Alfa Romeo Giulia GTA Red / White",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64G-TL031-RW_a1.jpg?v=1700559772",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-alfa-romeo-giulia-gta-red-white-global64",
+    "scale": "1/64",
+    "series": "GLOBAL64",
+    "make": "Alfa Romeo"
+  },
+  {
+    "modelName": "Toyota Supra RZ Logitech G AURORA with Container - Logitech Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-011-LGT22_30_a.jpg?v=1697598375",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/logitech-2-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Toyota"
+  },
+  {
+    "modelName": "Mitsubishi Lancer Evo X Logitech G NEXT DIMENSION with Container - Logitech Special Edition",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-004-LGT22_40_a.jpg?v=1697598589",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/logitech-1-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Mitsubishi"
+  },
+  {
+    "modelName": "American Diorama 1/64 Figures Set - Family Adventure - MIJO Exclusives",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/files/AD-76513MJ.jpg?v=1684138248",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/american-diorama-1-64-figures-set-family-adventure-mijo-exclusives",
+    "scale": "1/64",
+    "series": "",
+    "make": ""
+  },
+  {
+    "modelName": "Ford Sierra RS500 Cosworth Macau Guia Race 1989 #8 Winner",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0762/0201/products/T64-058-89MGP08_a1.jpg?v=1655455039",
+    "productURL": "https://www.tarmacworks.com/collections/tarmac-works/products/tarmac-works-1-64-ford-sierra-rs500-cosworth-macau-guia-race-1989-8-winner-hobby64",
+    "scale": "1/64",
+    "series": "HOBBY64",
+    "make": "Ford"
   },
   {
     "modelName": "VERTEX Toyota Aristo JZS161 Nob Taniguchi Special Spec.",
