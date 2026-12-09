@@ -344,11 +344,11 @@
     "make": "McLaren"
   },
   {
-    "modelName": "Pagani Zonda Revolution Barchetta Blue Full carbon CM64-RB-02",
+    "modelName": "Pagani Zonda Revolution Barchetta Blue Full carbon CM64-ZONDA-RB02",
     "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/image_2e4149a5-f829-4bcd-b44e-393db8ea1f86.jpg?v=1776544923",
     "productURL": "https://horizondiecast.com/products/preorder-cm-model-1-64-pagani-zonda-revolution-barchetta-blue-full-carbon-cm64-rb-2",
     "scale": "1/64",
-    "series": "CM64-RB-02",
+    "series": "CM64-ZONDA-RB02",
     "make": "Pagani"
   },
   {
@@ -950,6 +950,14 @@
     "scale": "1/64",
     "series": "CM64-EVOIX-10carbon",
     "make": "Mitsubishi"
+  },
+  {
+    "modelName": "Pagani Zonda Revolution Barchetta Blue Full carbon CM64-RB-02",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/image_2e4149a5-f829-4bcd-b44e-393db8ea1f86.jpg?v=1776544923",
+    "productURL": "https://horizondiecast.com/products/preorder-cm-model-1-64-pagani-zonda-revolution-barchetta-blue-full-carbon-cm64-rb-2",
+    "scale": "1/64",
+    "series": "CM64-RB-02",
+    "make": "Pagani"
   },
   {
     "modelName": "McLaren 720Se² GTR Darwin PRO - Malaysia Custom Black CM64-720se GTR-02",
