@@ -1,5 +1,112 @@
 [
   {
+    "modelName": "BMW M4 GT3 EVO #96 Turner Motorsport 2025 IMSA Long Beach",
+    "productCode": "MGT01458",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214052318791.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection",
+      "IMSA"
+    ]
+  },
+  {
+    "modelName": "Lamborghini Temerario GT3 #9 Pfaff Motorsports 2026 IMSA Sebring 12 Hrs",
+    "productCode": "MGT01457",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214052150798.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection",
+      "IMSA"
+    ]
+  },
+  {
+    "modelName": "Acura ARX-06 #60 Acura Meyer Shank Racing 2026 IMSA Daytona 24 Hrs",
+    "productCode": "MGT01456",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214051833686.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection",
+      "IMSA"
+    ]
+  },
+  {
+    "modelName": "McLaren F1 GTR #24 Gulf Racing 1995 Le Mans 24 Hrs",
+    "productCode": "MGT01455",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214050437519.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
+    ]
+  },
+  {
+    "modelName": "Ford Puma Rally1 #55 M-Sport Ford WRT 2026 Rally Monte-Carlo",
+    "productCode": "MGT01454",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214050106711.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
+    ]
+  },
+  {
+    "modelName": "Chevrolet Corvette #76 Greenwood Corvettes 1976 Le Mans 24 Hrs",
+    "productCode": "MGT01453",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214045509851.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
+    ]
+  },
+  {
+    "modelName": "Hyundai STARIA Ambulance",
+    "productCode": "MGT01467",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214045037494.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection",
+      "Regional Exclusive"
+    ]
+  },
+  {
+    "modelName": "Hyundai IONIQ 5 TAXI",
+    "productCode": "MGT01466",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214044649653.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection",
+      "Regional Exclusive"
+    ]
+  },
+  {
+    "modelName": "Hyundai PORTER Box Truck DHL",
+    "productCode": "MGT01465",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214044303130.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection",
+      "Regional Exclusive"
+    ]
+  },
+  {
+    "modelName": "Nissan LB-Super Silhouette (S15) SILVIA #555 Fausto Racing 2025 TDGP w/ Trophy",
+    "productCode": "MGT01389",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214043800760.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection",
+      "Regional Exclusive"
+    ]
+  },
+  {
     "modelName": "Land Rover Defender 90 1986 Camel Trophy Australia Team France",
     "productCode": "MGT01447",
     "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129200220440.JPG",
