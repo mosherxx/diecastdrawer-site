@@ -24,6 +24,22 @@
     "make": "Ferrari"
   },
   {
+    "modelName": "Alfa Romeo 33 Stradale Rosso Villa d’Este",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/BBRDIE6427.jpg?v=1797368156",
+    "productURL": "https://horizondiecast.com/products/preorder-bbr-1-64-alfa-romeo-33-stradale-rosso-villa-d-este-bbrdie6427",
+    "scale": "1/64",
+    "series": "BBRDIE6427",
+    "make": "Alfa Romeo"
+  },
+  {
+    "modelName": "Alfa Romeo 33 Stradale Verde Montreal",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/BBRDIE6428_1.jpg?v=1797351023",
+    "productURL": "https://horizondiecast.com/products/preorder-bbr-1-64-alfa-romeo-33-stradale-verde-montreal-bbrdie6428",
+    "scale": "1/64",
+    "series": "BBRDIE6428",
+    "make": "Alfa Romeo"
+  },
+  {
     "modelName": "Alfa Romeo Giulia GTA",
     "imageURL": "https://static.wikia.nocookie.net/bbr-diecast-models/images/6/6e/DIE6405.jpg",
     "productURL": "https://bbr-diecast-models.fandom.com/wiki/Alfa_Romeo_Giulia_GTA",
@@ -208,6 +224,14 @@
     "make": "Ferrari"
   },
   {
+    "modelName": "Ferrari 296 Speciale Verde Nürburgring",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/BBRFER64045.jpg?v=1797368248",
+    "productURL": "https://horizondiecast.com/products/preorder-bbr-1-64-ferrari-296-speciale-verde-nurburgring-bbrfer64045",
+    "scale": "1/64",
+    "series": "BBRFER64045",
+    "make": "Ferrari"
+  },
+  {
     "modelName": "Ferrari 296 Speciale – Grigio Silverstone Opaco",
     "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/image_1c37d3b1-d42b-4022-b2da-cf5b74bc1b69.jpg?v=1772996228",
     "productURL": "https://horizondiecast.com/products/preorder-bbr-1-64-ferrari-296-speciale-grigio-silverstone-opaco-bbrfer64043-1",
@@ -245,6 +269,14 @@
     "productURL": "https://bbr-diecast-models.fandom.com/wiki/Ferrari_599XX",
     "scale": "1/64",
     "series": "BBRFER64040",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Ferrari 599XX EVO #18 Blue",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/BBRFER64046.jpg?v=1797368366",
+    "productURL": "https://horizondiecast.com/products/preorder-bbr-1-64-ferrari-599xx-evo-18-blue-bbrfer64046",
+    "scale": "1/64",
+    "series": "BBRFER64046",
     "make": "Ferrari"
   },
   {
@@ -352,11 +384,35 @@
     "make": "Ferrari"
   },
   {
+    "modelName": "Ferrari F40 Rosso Corsa Red",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/BBRFER64052_1.jpg?v=1797292973",
+    "productURL": "https://horizondiecast.com/products/preorder-bbr-1-64-ferrari-f40-rosso-corsa-red-bbrfer64052",
+    "scale": "1/64",
+    "series": "BBRFER64052",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Ferrari F50 Rosso Corsa Hard Top Red",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/BBRFER64051_1.jpg?v=1797293338",
+    "productURL": "https://horizondiecast.com/products/preorder-bbr-1-64-ferrari-f50-rosso-corsa-hard-top-red-bbrfer64051",
+    "scale": "1/64",
+    "series": "BBRFER64051",
+    "make": "Ferrari"
+  },
+  {
     "modelName": "Ferrari F50 Rosso Corsa Open Top",
     "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/BBRFER64050.jpg?v=1795466723",
     "productURL": "https://horizondiecast.com/products/preorder-bbr-1-64-ferrari-f50-rosso-corsa-open-top-bbrfer64050",
     "scale": "1/64",
     "series": "BBRFER64050",
+    "make": "Ferrari"
+  },
+  {
+    "modelName": "Ferrari F80 Giallo Modena Yellow",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/BBRFER64053_1.jpg?v=1797350874",
+    "productURL": "https://horizondiecast.com/products/preorder-bbr-1-64-ferrari-f80-giallo-modena-yellow-bbrfer64053",
+    "scale": "1/64",
+    "series": "BBRFER64053",
     "make": "Ferrari"
   },
   {

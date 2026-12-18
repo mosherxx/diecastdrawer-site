@@ -1,5 +1,27 @@
 [
   {
+    "modelName": "Land Rover Defender 110 Crew Cab Custom \"Spectre\"",
+    "productCode": "MGT00934",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261217204156127.jpg",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "007 Movie Car",
+      "Full Collection"
+    ]
+  },
+  {
+    "modelName": "Aston Martin DB5 “No Time To Die”",
+    "productCode": "MGT00931",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261217203706003.JPG",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "007 Movie Car",
+      "Full Collection"
+    ]
+  },
+  {
     "modelName": "BMW M4 GT3 EVO #96 Turner Motorsport 2025 IMSA Long Beach",
     "productCode": "MGT01458",
     "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261214052318791.jpg",
@@ -104,6 +126,26 @@
     "marques": [
       "Full Collection",
       "Regional Exclusive"
+    ]
+  },
+  {
+    "modelName": "Dodge Charger \"Fast & Furious\" Dominic Toretto",
+    "productCode": "MGT01255",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129231256855.JPG",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
+    ]
+  },
+  {
+    "modelName": "Honda S2000 VeilSide Millenium \"The Fast and the Furious\" Johnny Tran",
+    "productCode": "MGT01253",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261129230608474.JPG",
+    "isReleased": false,
+    "marque": "Full Collection",
+    "marques": [
+      "Full Collection"
     ]
   },
   {

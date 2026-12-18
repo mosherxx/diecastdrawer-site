@@ -1,5 +1,35 @@
 [
   {
+    "modelName": "Subaru WRX STI Geometric V1",
+    "productCode": "KHMG335",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261217202447891.jpg",
+    "isReleased": false,
+    "marque": "Kaido House",
+    "marques": [
+      "Kaido House"
+    ]
+  },
+  {
+    "modelName": "Nissan Skyline GT-R R34 Kaido Works (V2 Aero) RS V1",
+    "productCode": "KHMG329",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261217201728004.jpg",
+    "isReleased": false,
+    "marque": "Kaido House",
+    "marques": [
+      "Kaido House"
+    ]
+  },
+  {
+    "modelName": "Volkswagen T1 TAMIYA x KAIDO HOUSE \"Sand Scorcher\"",
+    "productCode": "KHMG316",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261217201457655.jpg",
+    "isReleased": false,
+    "marque": "Kaido House",
+    "marques": [
+      "Kaido House"
+    ]
+  },
+  {
     "modelName": "Kaido House BBS Tent V2",
     "productCode": "KHMG307",
     "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/11/20261125034545433.jpg",
