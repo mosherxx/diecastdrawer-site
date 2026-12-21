@@ -10,6 +10,16 @@
     ]
   },
   {
+    "modelName": "KH-47 V1",
+    "productCode": "KHMG333",
+    "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261221091003342.jpg",
+    "isReleased": false,
+    "marque": "Kaido House",
+    "marques": [
+      "Kaido House"
+    ]
+  },
+  {
     "modelName": "Nissan Skyline GT-R R34 Kaido Works (V2 Aero) RS V1",
     "productCode": "KHMG329",
     "imageURL": "https://minigt.tsm-models.com/upload/picfile/2026/12/20261217201728004.jpg",

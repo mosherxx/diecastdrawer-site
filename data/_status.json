@@ -1,77 +1,77 @@
 {
-  "lastCheck": "2026-12-20T13:05:38.360972+00:00",
+  "lastCheck": "2026-12-21T17:27:21.627437+00:00",
   "feeds": {
     "hotwheels": {
       "count": 4258,
       "ok": true,
       "note": "ok",
       "changedThisRun": true,
-      "lastChanged": "2026-12-20T13:05:38.401649+00:00",
+      "lastChanged": "2026-12-21T17:27:21.655572+00:00",
       "firstSeen": "2026-11-12T12:11:06.036551+00:00",
-      "lastCheck": "2026-12-20T13:05:38.401651+00:00"
+      "lastCheck": "2026-12-21T17:27:21.655574+00:00"
     },
     "matchbox": {
       "count": 986,
       "ok": true,
-      "note": "stale 12d (warn)",
-      "changedThisRun": false,
-      "lastChanged": "2026-12-07T20:34:28.450619+00:00",
+      "note": "ok",
+      "changedThisRun": true,
+      "lastChanged": "2026-12-21T17:27:21.662712+00:00",
       "firstSeen": "2026-11-12T12:11:06.042446+00:00",
-      "lastCheck": "2026-12-20T13:05:38.417173+00:00"
+      "lastCheck": "2026-12-21T17:27:21.662713+00:00"
     },
     "minigt": {
-      "count": 1238,
+      "count": 1244,
       "ok": true,
       "note": "ok",
-      "changedThisRun": false,
-      "lastChanged": "2026-12-18T13:47:56.068846+00:00",
+      "changedThisRun": true,
+      "lastChanged": "2026-12-21T17:27:21.670995+00:00",
       "firstSeen": "2026-11-12T12:11:06.051207+00:00",
-      "lastCheck": "2026-12-20T13:05:38.425154+00:00"
+      "lastCheck": "2026-12-21T17:27:21.670997+00:00"
     },
     "kaidohouse": {
-      "count": 150,
+      "count": 151,
       "ok": true,
       "note": "ok",
-      "changedThisRun": false,
-      "lastChanged": "2026-12-18T13:47:56.071701+00:00",
+      "changedThisRun": true,
+      "lastChanged": "2026-12-21T17:27:21.674422+00:00",
       "firstSeen": "2026-11-12T12:11:06.054408+00:00",
-      "lastCheck": "2026-12-20T13:05:38.428435+00:00"
+      "lastCheck": "2026-12-21T17:27:21.674423+00:00"
     },
     "poprace": {
       "count": 639,
       "ok": true,
-      "note": "stale 28d (warn)",
+      "note": "stale 30d (warn)",
       "changedThisRun": false,
       "lastChanged": "2026-11-21T15:09:45.079017+00:00",
       "firstSeen": "2026-11-12T12:11:06.059143+00:00",
-      "lastCheck": "2026-12-20T13:05:38.434534+00:00"
+      "lastCheck": "2026-12-21T17:27:21.682436+00:00"
     },
     "tarmac": {
       "count": 428,
       "ok": true,
-      "note": "ok",
+      "note": "stale 5d (warn)",
       "changedThisRun": false,
       "lastChanged": "2026-12-16T02:52:05.732916+00:00",
       "firstSeen": "2026-11-12T12:11:06.063139+00:00",
-      "lastCheck": "2026-12-20T13:05:38.439797+00:00"
+      "lastCheck": "2026-12-21T17:27:21.686651+00:00"
     },
     "cmmodel": {
       "count": 121,
       "ok": true,
-      "note": "stale 10d (warn)",
+      "note": "stale 11d (warn)",
       "changedThisRun": false,
       "lastChanged": "2026-12-09T22:06:24.583694+00:00",
       "firstSeen": "2026-11-12T12:11:06.066223+00:00",
-      "lastCheck": "2026-12-20T13:05:38.443089+00:00"
+      "lastCheck": "2026-12-21T17:27:21.689773+00:00"
     },
     "bbr": {
-      "count": 77,
+      "count": 78,
       "ok": true,
       "note": "ok",
-      "changedThisRun": false,
-      "lastChanged": "2026-12-18T13:47:56.084613+00:00",
+      "changedThisRun": true,
+      "lastChanged": "2026-12-21T17:27:21.692885+00:00",
       "firstSeen": "2026-11-12T12:11:06.069103+00:00",
-      "lastCheck": "2026-12-20T13:05:38.446004+00:00"
+      "lastCheck": "2026-12-21T17:27:21.692886+00:00"
     }
   }
 }
